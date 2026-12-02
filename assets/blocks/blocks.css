@@ -1,0 +1,17 @@
+/* Aether SEO blocks: neutral styles that inherit the theme's type and colors. */
+.aether-faq__item { margin: 0 0 1.25em; }
+.aether-faq__q { margin: 0 0 0.35em; }
+.aether-faq__a > :last-child { margin-bottom: 0; }
+.aether-howto__steps { padding-left: 1.4em; }
+.aether-howto__step { margin: 0 0 1em; }
+.aether-howto__name { display: block; margin-bottom: 0.25em; }
+.aether-toc { border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 6px; padding: 0.9em 1.2em; margin: 0 0 1.5em; }
+.aether-toc__title { font-weight: 600; margin: 0 0 0.5em; }
+.aether-toc ul { list-style: none; margin: 0; padding: 0; }
+.aether-toc li { margin: 0.25em 0; }
+.aether-toc__l1 { padding-left: 1.2em; }
+.aether-toc__l2 { padding-left: 2.4em; }
+.aether-toc__l3 { padding-left: 3.6em; }
+.aether-toc__l4 { padding-left: 4.8em; }
+.aether-block__tools { display: flex; gap: 2px; justify-content: flex-end; opacity: 0.7; }
+.aether-toc__empty { opacity: 0.7; margin: 0; }
